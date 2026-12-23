@@ -1,0 +1,32 @@
+@use './variables' as v;
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: v.$color-bg;
+    color: v.$color-text;
+    font-family: v.$font-family;
+    min-height: 100vh;
+    display: flex;
+}
+
+button,
+input {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.main {
+    flex: 1;
+    min-width: 0;
+}

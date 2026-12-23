@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/styles/main.scss">
+    <title>TaskFlow</title>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar__logo">
+            <i data-lucide="layers"></i>
+            <span>TaskFlow</span>
+        </div>
+        <nav class="nav">
+            <p class="nav__title">Workspace</p>
+            <div class="nav__items">
+                <button class="nav__button">
+                    <i data-lucide="layout-dashboard"></i>
+                    Overview
+                </button>
+                <button class="nav__button nav__button--active">
+                    <i data-lucide="kanban"></i>
+                    Board
+                </button>
+                <button class="nav__button">
+                    <i data-lucide="list"></i>
+                    All tasks
+                </button>
+            </div>
+        </nav>
+        <div class="settings">
+            <p class="settings__title">Preferences</p>
+            <button class="settings__button">
+                <i data-lucide="settings"></i>
+                Settings
+            </button>
+        </div>
+        <div class="profile">
+            <div class="profile__avatar">D</div>
+            <div class="profile__info">
+                <p class="profile__name">Danila</p>
+                <p class="profile__workspace">Personal workspace</p>
+            </div>
+        </div>
+    </aside>
+    <main class="main">
+        <header class="header">
+            <div class="container">
+                <div class="header__breadcrumbs">
+                    <span>Workspace</span>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Board</span>
+                </div>
+                <div class="header__actions">
+                    <button class="header__notifications" aria-label="Notifications">
+                        <i data-lucide="bell"></i>
+                    </button>
+                    <button class="header__theme" aria-label="Change theme">
+                        <i data-lucide="sun"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <section class="info">
+            <div class="container">
+                <div class="workspace-header">
+                    <div class="workspace-header__text">
+                        <h1 class="workspace-header__title">My workspace</h1>
+                        <p class="workspace-header__description">Organize your work and stay productive.</p>
+                    </div>
+                    <button class="workspace-header__button">
+                        <i data-lucide="plus"></i>
+                        New task
+                    </button>
+                </div>
+                <div class="stats">
+                    <div class="stats__item">
+                        <p class="stats__title">
+                            <i data-lucide="clipboard-list"></i>
+                            Total tasks
+                        </p>
+                        <p class="stats__count">3</p>
+                    </div>
+                    <div class="stats__item">
+                        <p class="stats__title">
+                            <i data-lucide="clock"></i>
+                            In progress
+                        </p>
+                        <p class="stats__count">1</p>
+                    </div>
+                    <div class="stats__item">
+                        <p class="stats__title">
+                            <i data-lucide="circle-check"></i>
+                            Completed
+                        </p>
+                        <p class="stats__count">1</p>
+                    </div>
+                </div>
+                <div class="toolbar">
+                    <div class="toolbar__search">
+                        <i data-lucide="search"></i>
+                        <input type="search" class="toolbar__input" placeholder="Search tasks..." aria-label="Search tasks">
+                    </div>
+                    <button class="toolbar__filter">
+                        <i data-lucide="filter"></i>
+                        Filter
+                    </button>
+                    <button class="toolbar__sort">
+                        <i data-lucide="arrow-up-down"></i>
+                        Sort
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section class="board" aria-label="Task board">
+            <div class="container">
+                <div class="board__columns">
+                    <div class="column" data-status="todo">
+                        <div class="column__header">
+                            <span class="column__indicator"></span>
+                            <h2 class="column__title">To Do</h2>
+                            <span class="column__count">1</span>
+                            <button class="column__menu" aria-label="Column options">
+                                <i data-lucide="ellipsis"></i>
+                            </button>
+                        </div>
+                        <div class="column__tasks">
+                            <article class="task-card">
+                                <span class="task-card__priority task-card__priority--high">High</span>
+                                <h3 class="task-card__title">Design landing page</h3>
+                                <p class="task-card__description">Create the main website layout.</p>
+                                <div class="task-card__footer">
+                                    <p class="task-card__date">
+                                        <i data-lucide="calendar"></i>
+                                        <time datetime="2026-12-26">Dec 26</time>
+                                    </p>
+                                    <button class="task-card__menu" aria-label="Task options">
+                                        <i data-lucide="ellipsis"></i>
+                                    </button>
+                                </div>
+                            </article>
+                        </div>
+                        <button class="column__add">
+                            <i data-lucide="plus"></i>
+                            Add task
+                        </button>
+                    </div>
+                    <div class="column" data-status="in-progress">
+                        <div class="column__header">
+                            <span class="column__indicator"></span>
+                            <h2 class="column__title">In Progress</h2>
+                            <span class="column__count">1</span>
+                            <button class="column__menu" aria-label="Column options">
+                                <i data-lucide="ellipsis"></i>
+                            </button>
+                        </div>
+                        <div class="column__tasks">
+                            <article class="task-card">
+                                <span class="task-card__priority task-card__priority--medium">Medium</span>
+                                <h3 class="task-card__title">Develop dashboard</h3>
+                                <p class="task-card__description">Implement the workspace interface.</p>
+                                <div class="task-card__footer">
+                                    <p class="task-card__date">
+                                        <i data-lucide="calendar"></i>
+                                        <time datetime="2026-12-24">Dec 24</time>
+                                    </p>
+                                    <button class="task-card__menu" aria-label="Task options">
+                                        <i data-lucide="ellipsis"></i>
+                                    </button>
+                                </div>
+                            </article>
+                        </div>
+                        <button class="column__add">
+                            <i data-lucide="plus"></i>
+                            Add task
+                        </button>
+                    </div>
+                    <div class="column" data-status="done">
+                        <div class="column__header">
+                            <span class="column__indicator"></span>
+                            <h2 class="column__title">Done</h2>
+                            <span class="column__count">1</span>
+                            <button class="column__menu" aria-label="Column options">
+                                <i data-lucide="ellipsis"></i>
+                            </button>
+                        </div>
+                        <div class="column__tasks">
+                            <article class="task-card">
+                                <span class="task-card__priority task-card__priority--low">Low</span>
+                                <h3 class="task-card__title">Initialize project</h3>
+                                <p class="task-card__description">Configure Vite and SCSS.</p>
+                                <div class="task-card__footer">
+                                    <p class="task-card__date">
+                                        <i data-lucide="calendar"></i>
+                                        <time datetime="2026-12-22">Dec 22</time>
+                                    </p>
+                                    <button class="task-card__menu" aria-label="Task options">
+                                        <i data-lucide="ellipsis"></i>
+                                    </button>
+                                </div>
+                            </article>
+                        </div>
+                        <button class="column__add">
+                            <i data-lucide="plus"></i>
+                            Add task
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="progress" aria-label="Project progress">
+            <div class="container">
+                <div class="progress__header">
+                    <p class="progress__title">Project progress</p>
+                    <p class="progress__value">33%</p>
+                </div>
+                <div class="progress__track" role="progressbar" aria-label="Completed tasks" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress__fill"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+@use './variables' as v;
+
+@mixin nav-button {
+    padding: 10px;
+    text-align: left;
+    width: 100%;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    border-radius: v.$border-radius;
+    svg {
+        width: 18px;
+        height: 18px;
+        color: v.$color-muted;
+    }
+}

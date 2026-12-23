@@ -1,0 +1,89 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+
+.sidebar{
+    padding: 16px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    max-height: 100vh;
+    position: sticky;
+    overflow: hidden;
+    top: 0;
+    flex-shrink: 0;
+    gap: 20px;
+    &__logo{
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+        font-size: 20px;
+        gap: 10px;
+        svg{
+            width: 32px;
+            height: 32px;
+            color: v.$color-accent;
+        }
+    }
+
+    .nav{
+        &__title{
+            font-size: 11px;
+            color: v.$color-muted;
+        }
+        &__items{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        &__button{
+            @include m.nav-button;
+            &--active{
+                color: #b8aaff;
+                background: #28243e;
+                svg{
+                    color: inherit;
+                }
+            }
+        }
+    }
+
+    .settings{
+        &__title{
+            font-size: 11px;
+            color: v.$color-muted;
+        }
+        &__button{
+            @include m.nav-button;
+            &--active{
+                color: #b8aaff;
+                background: #28243e;
+                svg{
+                    color: inherit;
+                }
+            }
+        }
+    }
+
+    .profile{
+        padding: 10px 0 0 0;
+        border-top: 1px solid v.$color-border;
+        margin-top: auto;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        &__avatar{
+            border-radius: 50px;
+            background: v.$color-accent;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        &__workspace{
+            color: v.$color-muted;
+            font-size: 11px;
+        }
+    }
+}

@@ -1,0 +1,42 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+
+.toolbar{
+    display: flex;
+    gap: 12px;
+    font-size: 14px;
+    padding: 20px 0 0 0;
+    &__search{
+        display: flex;
+        flex: 1;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        background: #191b23;
+        border: 1px solid v.$color-border;
+        border-radius: 8px;
+        padding: 10px 12px;
+        input{
+            background: transparent;
+            width: 100%;
+            border: none;
+            outline: none;
+            height: 100%;
+            
+        }
+    }
+    &__filter, &__sort{
+        background: #191b23;
+        border: 1px solid v.$color-border;
+        border-radius: 8px;
+        padding: 10px 12px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: v.$color-muted;
+    }
+    svg{
+        
+        width: 18px;
+    }
+}

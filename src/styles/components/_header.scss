@@ -1,0 +1,31 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+
+.header{
+    
+    &__main{
+        display: flex;
+        justify-content: space-between;
+        padding:  0 0 10px 0;
+        border-bottom: 1px solid v.$color-border;
+    }
+    &__breadcrumbs{
+        display: flex;
+        gap: 8px;
+        font-size: 14px;
+        align-items: center;
+        svg{
+            width: 20px;
+        }
+    }
+    &__actions{
+        display: flex;
+        gap: 16px;
+        button{
+            @include m.nav-button;
+            :hover{
+                color: v.$color-text;
+            }
+        }
+    }
+}

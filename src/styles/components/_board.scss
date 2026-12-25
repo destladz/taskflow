@@ -1,0 +1,10 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+
+.board{
+    &__columns{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+}

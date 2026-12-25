@@ -12,6 +12,8 @@
     top: 0;
     flex-shrink: 0;
     gap: 20px;
+    background: v.$color-sidebar;
+    border-right: 1px solid v.$color-border ;
     &__logo{
         display: flex;
         align-items: center;

@@ -1,0 +1,68 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+
+.column{
+    background: v.$color-sidebar;
+    border: 1px solid v.$color-border;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    &__header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 0 10px 0;
+    }
+    &__left{
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        font-size: 12px;
+    }
+    &__indicator{
+        width: 8px;
+        height: 8px;
+        border-radius: 80px;
+        &-todo{
+            background: #675f5f;
+        }
+        &-inprogress{
+            background: #e4e761;
+        }
+        &-done{
+            background: #80e533;
+        }
+    }
+    &__right{
+        display: flex;
+        align-items: center;
+        color: v.$color-muted;
+        font-size: 14px;
+        gap: 15px;
+        font-weight: 600;
+    }
+    &__menu{
+        background: none;
+        outline: none;
+        border: none;
+        svg{
+            width: 15px;
+        }
+
+    }
+    &__add{
+        padding: 10px 0 0 0;
+        background: none;
+        border: none;
+        color: v.$color-muted;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        svg{
+            width: 14px;
+        }
+    }
+}

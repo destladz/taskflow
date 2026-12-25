@@ -120,12 +120,16 @@
                 <div class="board__columns">
                     <div class="column" data-status="todo">
                         <div class="column__header">
-                            <span class="column__indicator"></span>
-                            <h2 class="column__title">To Do</h2>
-                            <span class="column__count">1</span>
-                            <button class="column__menu" aria-label="Column options">
-                                <i data-lucide="ellipsis"></i>
-                            </button>
+                            <div class="column__left">
+                                <span class="column__indicator column__indicator-todo"></span>
+                                <h2 class="column__title">To Do</h2>
+                            </div>
+                            <div class="column__right">
+                                <span class="column__count ">1</span>
+                                <button class="column__menu" aria-label="Column options">
+                                    <i data-lucide="ellipsis"></i>
+                                </button>
+                            </div>
                         </div>
                         <div class="column__tasks">
                             <article class="task-card">
@@ -150,12 +154,16 @@
                     </div>
                     <div class="column" data-status="in-progress">
                         <div class="column__header">
-                            <span class="column__indicator"></span>
-                            <h2 class="column__title">In Progress</h2>
-                            <span class="column__count">1</span>
-                            <button class="column__menu" aria-label="Column options">
-                                <i data-lucide="ellipsis"></i>
-                            </button>
+                            <div class="column__left">
+                                <span class="column__indicator column__indicator-inprogress"></span>
+                                <h2 class="column__title">In Progress</h2>
+                            </div>
+                            <div class="column__right">
+                                <span class="column__count">1</span>
+                                <button class="column__menu" aria-label="Column options">
+                                    <i data-lucide="ellipsis"></i>
+                                </button>
+                            </div>
                         </div>
                         <div class="column__tasks">
                             <article class="task-card">
@@ -180,12 +188,16 @@
                     </div>
                     <div class="column" data-status="done">
                         <div class="column__header">
-                            <span class="column__indicator"></span>
-                            <h2 class="column__title">Done</h2>
-                            <span class="column__count">1</span>
-                            <button class="column__menu" aria-label="Column options">
-                                <i data-lucide="ellipsis"></i>
-                            </button>
+                            <div class="column__left">
+                                <span class="column__indicator column__indicator-done"></span>
+                                <h2 class="column__title">Done</h2>
+                            </div>
+                            <div class="column__right">
+                                <span class="column__count">1</span>
+                                <button class="column__menu" aria-label="Column options">
+                                    <i data-lucide="ellipsis"></i>
+                                </button>
+                            </div>
                         </div>
                         <div class="column__tasks">
                             <article class="task-card">

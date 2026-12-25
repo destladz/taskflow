@@ -1,0 +1,27 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+
+.progress{
+    padding: 20px 0 0 0;
+    &__header{
+        display: flex;
+        justify-content: space-between;
+        color: v.$color-muted;
+        font-weight: 500;
+        font-size: 14px;
+    }
+    &__track{
+        margin: 10px 0 0 0;
+        width: 100%;
+        background: v.$color-card;
+        height: 8px;
+        border-radius: 8px;
+    }
+    &__fill{
+        background: v.$color-accent;
+        z-index: 100;
+        width: 33%;
+        height: 8px;
+        border-radius: 8px;
+    }
+}
